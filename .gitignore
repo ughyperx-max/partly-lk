@@ -1,0 +1,16 @@
+﻿node_modules/
+.next/
+out/
+dist/
+.vercel/
+.turbo/
+pnpm-lock.yaml
+yarn.lock
+.env
+.env.local
+dev.db
+*.sqlite*
+*.db-journal
+*.log
+.DS_Store
+coverage/
